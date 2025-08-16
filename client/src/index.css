@@ -121,7 +121,10 @@
 
   .floating-nav {
     backdrop-filter: blur(10px);
-    background: rgba(255, 255, 255, 0.85);
+  }
+
+  .dark .floating-nav {
+    background: rgba(15, 23, 42, 0.85);
   }
 
   .section-fade {
@@ -133,6 +136,10 @@
   .section-fade.visible {
     opacity: 1;
     transform: translateY(0);
+  }
+
+  .dark .section-fade {
+    color: rgb(203 213 225);
   }
 
   .card-hover {

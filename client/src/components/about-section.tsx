@@ -12,7 +12,7 @@ export default function AboutSection() {
   };
 
   return (
-    <section id="about" className="py-20 bg-white">
+    <section id="about" className="py-20 bg-white dark:bg-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="section-fade">
           <motion.div 
@@ -22,7 +22,7 @@ export default function AboutSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mb-6">About Dr. Jadoon</h2>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 dark:text-white mb-6">About Dr. Jadoon</h2>
             <div className="w-24 h-1 bg-primary-600 mx-auto"></div>
           </motion.div>
           
@@ -34,7 +34,7 @@ export default function AboutSection() {
               transition={{ duration: 0.8, delay: 0.2 }}
               viewport={{ once: true }}
             >
-              <div className="prose prose-lg text-slate-600">
+              <div className="prose prose-lg text-slate-600 dark:text-slate-300">
                 <p className="text-xl leading-relaxed">
                   {academicData.biography.current}
                 </p>
@@ -49,11 +49,11 @@ export default function AboutSection() {
               </div>
               
               <motion.div 
-                className="bg-slate-50 p-6 rounded-xl"
+                className="bg-slate-50 dark:bg-slate-700 p-6 rounded-xl"
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.2 }}
               >
-                <h3 className="text-xl font-semibold text-slate-900 mb-4">Research Interests</h3>
+                <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-4">Research Interests</h3>
                 <div className="grid grid-cols-1 gap-3">
                   {academicData.researchInterests.map((interest, index) => {
                     const IconComponent = researchIcons[interest as keyof typeof researchIcons] || Network;
@@ -67,7 +67,7 @@ export default function AboutSection() {
                         viewport={{ once: true }}
                       >
                         <IconComponent className="w-5 h-5 text-primary-600 mr-3 flex-shrink-0" />
-                        <span className="text-slate-700">{interest}</span>
+                        <span className="text-slate-700 dark:text-slate-300">{interest}</span>
                       </motion.div>
                     );
                   })}
@@ -82,8 +82,8 @@ export default function AboutSection() {
               transition={{ duration: 0.8, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              <div className="bg-gradient-to-br from-primary-50 to-sky-50 p-8 rounded-2xl">
-                <h3 className="text-2xl font-serif font-semibold text-slate-900 mb-6">Education</h3>
+              <div className="bg-gradient-to-br from-primary-50 to-sky-50 dark:from-slate-700 dark:to-slate-600 p-8 rounded-2xl">
+                <h3 className="text-2xl font-serif font-semibold text-slate-900 dark:text-white mb-6">Education</h3>
                 
                 <div className="space-y-6">
                   {academicData.education.map((edu, index) => (
@@ -97,14 +97,14 @@ export default function AboutSection() {
                     >
                       <div className="w-3 h-3 bg-primary-600 rounded-full mt-2 mr-4 flex-shrink-0"></div>
                       <div>
-                        <h4 className="font-semibold text-slate-900">{edu.degree}</h4>
-                        <p className="text-primary-600 font-medium">{edu.institution}</p>
-                        <p className="text-slate-600 text-sm">{edu.location}, {edu.year}</p>
+                        <h4 className="font-semibold text-slate-900 dark:text-white">{edu.degree}</h4>
+                        <p className="text-primary-600 dark:text-primary-400 font-medium">{edu.institution}</p>
+                        <p className="text-slate-600 dark:text-slate-300 text-sm">{edu.location}, {edu.year}</p>
                         {edu.distinction && (
-                          <p className="text-slate-500 text-sm italic">{edu.distinction}</p>
+                          <p className="text-slate-500 dark:text-slate-400 text-sm italic">{edu.distinction}</p>
                         )}
                         {edu.note && (
-                          <p className="text-slate-500 text-sm italic">{edu.note}</p>
+                          <p className="text-slate-500 dark:text-slate-400 text-sm italic">{edu.note}</p>
                         )}
                       </div>
                     </motion.div>

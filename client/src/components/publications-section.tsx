@@ -31,7 +31,7 @@ export default function PublicationsSection() {
   };
 
   return (
-    <section id="research" className="py-20 bg-white">
+    <section id="research" className="py-20 bg-white dark:bg-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="section-fade">
           <motion.div 
@@ -41,9 +41,9 @@ export default function PublicationsSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mb-6">Research Publications</h2>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 dark:text-white mb-6">Research Publications</h2>
             <div className="w-24 h-1 bg-primary-600 mx-auto mb-4"></div>
-            <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+            <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
               Contributing to the advancement of wireless communications, networking, and computer science through 
               peer-reviewed research and international collaborations.
             </p>
@@ -58,7 +58,7 @@ export default function PublicationsSection() {
               return (
                 <motion.div 
                   key={index}
-                  className={`p-8 rounded-xl card-hover border-l-4 ${borderColor}`}
+                  className={`p-8 rounded-xl card-hover border-l-4 bg-white dark:bg-slate-700 ${borderColor}`}
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
@@ -67,13 +67,13 @@ export default function PublicationsSection() {
                 >
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
                     <div className="flex-1">
-                      <h3 className="text-xl font-semibold text-slate-900 mb-3">
+                      <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">
                         {pub.title}
                       </h3>
-                      <p className="text-slate-600 mb-3">
+                      <p className="text-slate-600 dark:text-slate-300 mb-3">
                         <strong>Authors:</strong> {pub.authors}
                       </p>
-                      <p className="text-slate-600">
+                      <p className="text-slate-600 dark:text-slate-300">
                         <strong>Venue:</strong> {pub.venue}
                         {pub.pages && `, ${pub.pages}`}
                         {pub.volume && `, ${pub.volume}`}

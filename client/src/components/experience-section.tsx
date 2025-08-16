@@ -3,7 +3,7 @@ import { academicData } from "@/data/academic-data";
 
 export default function ExperienceSection() {
   return (
-    <section id="experience" className="py-20 bg-slate-50">
+    <section id="experience" className="py-20 bg-slate-50 dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="section-fade">
           <motion.div 
@@ -13,7 +13,7 @@ export default function ExperienceSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mb-6">Professional Experience</h2>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 dark:text-white mb-6">Professional Experience</h2>
             <div className="w-24 h-1 bg-primary-600 mx-auto"></div>
           </motion.div>
           
@@ -37,7 +37,7 @@ export default function ExperienceSection() {
                     index % 2 === 0 ? "md:text-right md:pr-8" : "md:pl-8 md:col-start-2"
                   }`}>
                     <motion.div 
-                      className="bg-white p-6 rounded-xl shadow-lg card-hover"
+                      className="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-lg card-hover"
                       whileHover={{ y: -8, boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)" }}
                       transition={{ duration: 0.3 }}
                     >
@@ -49,16 +49,16 @@ export default function ExperienceSection() {
                           </span>
                         )}
                       </div>
-                      <h3 className="text-xl font-bold text-slate-900 mb-2">{exp.position}</h3>
-                      <p className="text-slate-600 mb-2">{exp.institution}</p>
+                      <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">{exp.position}</h3>
+                      <p className="text-slate-600 dark:text-slate-300 mb-2">{exp.institution}</p>
                       {exp.department && (
-                        <p className="text-slate-500 text-sm">{exp.department}</p>
+                        <p className="text-slate-500 dark:text-slate-400 text-sm">{exp.department}</p>
                       )}
                       {exp.grade && (
-                        <p className="text-slate-500 text-sm">{exp.grade}</p>
+                        <p className="text-slate-500 dark:text-slate-400 text-sm">{exp.grade}</p>
                       )}
                       {exp.location && (
-                        <p className="text-slate-500 text-sm">{exp.location}</p>
+                        <p className="text-slate-500 dark:text-slate-400 text-sm">{exp.location}</p>
                       )}
                     </motion.div>
                   </div>

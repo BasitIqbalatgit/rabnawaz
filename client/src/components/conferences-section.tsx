@@ -25,7 +25,7 @@ export default function ConferencesSection() {
   };
 
   return (
-    <section id="conferences" className="py-20 bg-slate-50">
+    <section id="conferences" className="py-20 bg-slate-50 dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="section-fade">
           <motion.div 
@@ -35,9 +35,9 @@ export default function ConferencesSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mb-6">Conference Participation</h2>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 dark:text-white mb-6">Conference Participation</h2>
             <div className="w-24 h-1 bg-primary-600 mx-auto mb-4"></div>
-            <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+            <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
               Active participation in national and international conferences, workshops, and academic events 
               to share research findings and collaborate with global research community.
             </p>
@@ -52,7 +52,7 @@ export default function ConferencesSection() {
               return (
                 <motion.div 
                   key={index}
-                  className="bg-white p-6 rounded-xl shadow-lg card-hover"
+                  className="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-lg card-hover"
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
@@ -64,14 +64,14 @@ export default function ConferencesSection() {
                       <IconComponent className="w-6 h-6" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-semibold text-slate-900 text-sm leading-tight">{conf.name}</h3>
-                      <p className="text-sm text-slate-600 flex items-center mt-1">
+                      <h3 className="font-semibold text-slate-900 dark:text-white text-sm leading-tight">{conf.name}</h3>
+                      <p className="text-sm text-slate-600 dark:text-slate-300 flex items-center mt-1">
                         <MapPin className="w-3 h-3 mr-1" />
                         {conf.location}
                       </p>
                     </div>
                   </div>
-                  <p className="text-slate-600 text-sm mb-3">{conf.date}</p>
+                  <p className="text-slate-600 dark:text-slate-300 text-sm mb-3">{conf.date}</p>
                   <span className={`inline-block px-3 py-1 text-xs rounded-full ${badgeColor}`}>
                     {conf.type}
                   </span>
@@ -87,7 +87,7 @@ export default function ConferencesSection() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <p className="text-slate-600 mb-6">
+            <p className="text-slate-600 dark:text-slate-300 mb-6">
               Participated in <strong>15+ international conferences</strong> and workshops across multiple countries
             </p>
             <div className="flex flex-wrap justify-center gap-4">

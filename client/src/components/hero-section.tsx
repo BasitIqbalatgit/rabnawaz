@@ -16,7 +16,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-sky-50 pt-16">
+    <section id="hero" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-sky-50 dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 pt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -39,11 +39,11 @@ export default function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            <span className="gradient-text">{academicData.personalInfo.name}</span>
+            <span className="gradient-text dark:text-white">{academicData.personalInfo.name}</span>
           </motion.h1>
           
           <motion.div 
-            className="text-xl md:text-2xl text-slate-600 mb-4 font-medium"
+            className="text-xl md:text-2xl text-slate-600 dark:text-slate-300 mb-4 font-medium"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
@@ -52,7 +52,7 @@ export default function HeroSection() {
           </motion.div>
           
           <motion.div 
-            className="text-lg md:text-xl text-slate-500 mb-8"
+            className="text-lg md:text-xl text-slate-500 dark:text-slate-400 mb-8"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
@@ -113,7 +113,7 @@ export default function HeroSection() {
               animate={{ y: [0, -5, 0] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             >
-              <ChevronDown className="w-8 h-8 text-slate-400 mx-auto cursor-pointer" onClick={scrollToAbout} />
+              <ChevronDown className="w-8 h-8 text-slate-400 dark:text-slate-500 mx-auto cursor-pointer" onClick={scrollToAbout} />
             </motion.div>
           </motion.div>
         </motion.div>

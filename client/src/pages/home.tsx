@@ -4,6 +4,7 @@ import HeroSection from "@/components/hero-section";
 import AboutSection from "@/components/about-section";
 import ExperienceSection from "@/components/experience-section";
 import PublicationsSection from "@/components/publications-section";
+import GallerySection from "@/components/gallery-section";
 import ConferencesSection from "@/components/conferences-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
@@ -35,12 +36,13 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bg-slate-50 text-slate-700 font-sans leading-relaxed">
+    <div className="bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-300 font-sans leading-relaxed">
       <Navigation />
       <HeroSection />
       <AboutSection />
       <ExperienceSection />
       <PublicationsSection />
+      <GallerySection />
       <ConferencesSection />
       <ContactSection />
       <Footer />

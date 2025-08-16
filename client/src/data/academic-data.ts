@@ -149,6 +149,125 @@ export const academicData = {
     }
   ],
 
+  gallery: {
+    featured: [
+      {
+        id: "1",
+        title: "Research Laboratory at USTC",
+        description: "Working in the Key Laboratory of Wireless Optical Communication",
+        category: "Research",
+        imageUrl: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "2",
+        title: "Conference Presentation",
+        description: "Presenting research findings at IEEE ICCCS 2017, Krakow",
+        category: "Conference",
+        imageUrl: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "3",
+        title: "COMSATS University Campus",
+        description: "Beautiful campus of COMSATS University Abbottabad",
+        category: "University",
+        imageUrl: "https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "4",
+        title: "Academic Collaboration",
+        description: "Meeting with international researchers",
+        category: "Collaboration",
+        imageUrl: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      }
+    ],
+    all: [
+      {
+        id: "1",
+        title: "Research Laboratory at USTC",
+        description: "Working in the Key Laboratory of Wireless Optical Communication",
+        category: "Research",
+        imageUrl: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "2",
+        title: "Conference Presentation",
+        description: "Presenting research findings at IEEE ICCCS 2017, Krakow",
+        category: "Conference",
+        imageUrl: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "3",
+        title: "COMSATS University Campus",
+        description: "Beautiful campus of COMSATS University Abbottabad",
+        category: "University",
+        imageUrl: "https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "4",
+        title: "Academic Collaboration",
+        description: "Meeting with international researchers",
+        category: "Collaboration",
+        imageUrl: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "5",
+        title: "Wireless Network Research",
+        description: "Advanced wireless communication systems research",
+        category: "Research",
+        imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "6",
+        title: "International Workshop",
+        description: "DAAD Summer Academy in Germany",
+        category: "Workshop",
+        imageUrl: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "7",
+        title: "Academic Achievement",
+        description: "PhD completion ceremony at USTC",
+        category: "Achievement",
+        imageUrl: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "8",
+        title: "Technology Innovation",
+        description: "Working on next-generation communication technologies",
+        category: "Innovation",
+        imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "9",
+        title: "Student Mentoring",
+        description: "Guiding graduate students in research projects",
+        category: "Teaching",
+        imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "10",
+        title: "Global Research Network",
+        description: "Collaborating with researchers worldwide",
+        category: "Collaboration",
+        imageUrl: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "11",
+        title: "Technical Documentation",
+        description: "Publishing research findings and technical papers",
+        category: "Publication",
+        imageUrl: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      },
+      {
+        id: "12",
+        title: "Innovation Lab",
+        description: "State-of-the-art research facilities",
+        category: "Research",
+        imageUrl: "https://images.unsplash.com/photo-1567443024551-15169d5be98e?w=800&h=600&fit=crop&crop=entropy&auto=format"
+      }
+    ]
+  },
+
   conferences: [
     {
       name: "IEEE ICCCS 2017",
