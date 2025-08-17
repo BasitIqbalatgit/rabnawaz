@@ -210,3 +210,16 @@
 .animate-bounce-subtle {
   animation: bounceSubtle 2s infinite;
 }
+
+/* Text Shadow Utilities */
+.text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.text-shadow-lg {
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+.text-shadow-xl {
+  text-shadow: 0 6px 8px rgba(0, 0, 0, 0.5);
+}

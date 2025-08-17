@@ -8,13 +8,7 @@ import { academicData } from "@/data/academic-data";
 
 export default function Gallery() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
-  const [filter, setFilter] = useState<string>("all");
-
-  const categories = ["all", ...Array.from(new Set(academicData.gallery.all.map(item => item.category)))];
-  
-  const filteredImages = filter === "all" 
-    ? academicData.gallery.all 
-    : academicData.gallery.all.filter(item => item.category === filter);
+  const galleryImages = academicData.gallery.all;
 
   const openLightbox = (index: number) => {
     setSelectedImage(index);
@@ -28,9 +22,9 @@ export default function Gallery() {
     if (selectedImage === null) return;
     
     if (direction === "prev") {
-      setSelectedImage(selectedImage === 0 ? filteredImages.length - 1 : selectedImage - 1);
+      setSelectedImage(selectedImage === 0 ? galleryImages.length - 1 : selectedImage - 1);
     } else {
-      setSelectedImage(selectedImage === filteredImages.length - 1 ? 0 : selectedImage + 1);
+      setSelectedImage(selectedImage === galleryImages.length - 1 ? 0 : selectedImage + 1);
     }
   };
 
@@ -54,36 +48,16 @@ export default function Gallery() {
               </button>
             </Link>
             <h1 className="text-4xl md:text-6xl font-serif font-bold text-slate-900 dark:text-white mb-6">
-              Academic Gallery
+              Personal Gallery
             </h1>
             <div className="w-24 h-1 bg-primary-600 mx-auto mb-4"></div>
             <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-              Explore my academic journey through images showcasing research activities, 
-              conferences, collaborations, and professional milestones.
+              A curated collection of moments that inspire, landscapes that captivate, and experiences 
+              that shape the beautiful tapestry of life's journey.
             </p>
           </motion.div>
 
-          {/* Filter Buttons */}
-          <motion.div 
-            className="flex flex-wrap justify-center gap-4 mb-12"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
-            {categories.map((category) => (
-              <button
-                key={category}
-                onClick={() => setFilter(category)}
-                className={`px-6 py-2 rounded-full font-medium transition-colors ${
-                  filter === category
-                    ? "bg-primary-600 text-white"
-                    : "bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-100 dark:hover:bg-slate-700"
-                }`}
-              >
-                {category.charAt(0).toUpperCase() + category.slice(1)}
-              </button>
-            ))}
-          </motion.div>
+
 
           {/* Masonry Grid */}
           <motion.div 
@@ -92,7 +66,7 @@ export default function Gallery() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            {filteredImages.map((item, index) => (
+            {galleryImages.map((item, index) => (
               <motion.div
                 key={item.id}
                 className="break-inside-avoid group relative overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-lg cursor-pointer"
@@ -115,11 +89,7 @@ export default function Gallery() {
                     </div>
                   </div>
                 </div>
-                <div className="p-4">
-                  <span className="inline-block px-3 py-1 bg-primary-100 dark:bg-primary-900 text-primary-800 dark:text-primary-200 text-xs rounded-full">
-                    {item.category}
-                  </span>
-                </div>
+
               </motion.div>
             ))}
           </motion.div>
@@ -137,8 +107,8 @@ export default function Gallery() {
         >
           <div className="relative max-w-4xl max-h-full">
             <motion.img
-              src={filteredImages[selectedImage].imageUrl}
-              alt={filteredImages[selectedImage].title}
+              src={galleryImages[selectedImage].imageUrl}
+              alt={galleryImages[selectedImage].title}
               className="max-w-full max-h-full object-contain rounded-lg"
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
@@ -177,11 +147,8 @@ export default function Gallery() {
             
             {/* Image Info */}
             <div className="absolute bottom-4 left-4 right-4 bg-black/50 text-white p-4 rounded-lg">
-              <h3 className="font-semibold text-lg mb-1">{filteredImages[selectedImage].title}</h3>
-              <p className="text-sm text-white/80">{filteredImages[selectedImage].description}</p>
-              <span className="inline-block mt-2 px-3 py-1 bg-primary-600 text-white text-xs rounded-full">
-                {filteredImages[selectedImage].category}
-              </span>
+              <h3 className="font-semibold text-lg mb-1">{galleryImages[selectedImage].title}</h3>
+              <p className="text-sm text-white/80">{galleryImages[selectedImage].description}</p>
             </div>
           </div>
         </motion.div>
