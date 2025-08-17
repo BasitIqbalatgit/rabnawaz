@@ -114,6 +114,16 @@ startxref
     URL.revokeObjectURL(url);
   };
 
+  const handleDownloadPDF = (pdfPath: string, title: string) => {
+    // Create a link element to download the actual PDF
+    const a = document.createElement('a');
+    a.href = pdfPath;
+    a.download = `${title.replace(/[^a-zA-Z0-9]/g, '_')}.pdf`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  };
+
   const MaterialSection = ({ 
     title, 
     items, 
@@ -121,7 +131,7 @@ startxref
     type 
   }: { 
     title: string; 
-    items: string[] | { title: string; author?: string }[]; 
+    items: string[] | { title: string; author?: string }[] | { title: string; pdf: string }[] | { title: string; author?: string; pdf?: string }[]; 
     icon: any;
     type: string;
   }) => {
@@ -144,7 +154,9 @@ startxref
             {displayItems.map((item, index) => {
               const isObject = typeof item === 'object';
               const title = isObject ? item.title : item;
-              const author = isObject ? item.author : "Rab Nawaz Jadoon";
+              const author = isObject && 'author' in item ? item.author : "Rab Nawaz Jadoon";
+              const pdf = isObject && 'pdf' in item ? item.pdf : null;
+              const hasPdf = pdf && typeof pdf === 'string';
 
               return (
                 <div
@@ -164,10 +176,11 @@ startxref
                   <Button
                     size="sm"
                     variant="outline"
-                    onClick={() => handleDownload(title, author)}
+                    onClick={() => hasPdf ? handleDownloadPDF(pdf, title) : handleDownload(title, author)}
                     className="ml-4"
                   >
-                    <Download className="w-4 h-4" />
+                    <Download className="w-4 h-4 mr-2" />
+                    {hasPdf ? 'Download PDF' : 'Download'}
                   </Button>
                 </div>
               );

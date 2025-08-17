@@ -2,8 +2,6 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft, X, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "wouter";
-import Navigation from "@/components/navigation";
-import Footer from "@/components/footer";
 import { academicData } from "@/data/academic-data";
 
 export default function Gallery() {
@@ -30,9 +28,7 @@ export default function Gallery() {
 
   return (
     <div className="bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-300 font-sans leading-relaxed min-h-screen">
-      <Navigation />
-      
-      <div className="pt-20 pb-20">
+      <div className="pt-8 pb-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Header */}
           <motion.div 
@@ -42,16 +38,16 @@ export default function Gallery() {
             transition={{ duration: 0.8 }}
           >
             <Link href="/">
-              <button className="inline-flex items-center text-primary-600 hover:text-primary-700 mb-6 transition-colors">
-                <ArrowLeft className="w-5 h-5 mr-2" />
-                Back to Home
+              <button className="inline-flex items-center text-primary-600 hover:text-primary-700 mb-8 transition-colors text-lg">
+                <ArrowLeft className="w-6 h-6 mr-2" />
+                Back to Portfolio
               </button>
             </Link>
-            <h1 className="text-4xl md:text-6xl font-serif font-bold text-slate-900 dark:text-white mb-6">
+            <h1 className="text-5xl md:text-7xl font-serif font-bold text-slate-900 dark:text-white mb-8">
               Personal Gallery
             </h1>
-            <div className="w-24 h-1 bg-primary-600 mx-auto mb-4"></div>
-            <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+            <div className="w-32 h-1 bg-primary-600 mx-auto mb-6"></div>
+            <p className="text-xl text-slate-600 dark:text-slate-300 max-w-4xl mx-auto leading-relaxed">
               A curated collection of moments that inspire, landscapes that captivate, and experiences 
               that shape the beautiful tapestry of life's journey.
             </p>
@@ -153,8 +149,6 @@ export default function Gallery() {
           </div>
         </motion.div>
       )}
-
-      <Footer />
     </div>
   );
 }
