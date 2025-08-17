@@ -48,6 +48,7 @@ export default function Navigation() {
     { href: "#about", label: "About" },
     { href: "#experience", label: "Experience" },
     { href: "#research", label: "Research" },
+    { href: "#courses", label: "Courses" },
     { href: "#gallery", label: "Gallery" },
     { href: "#conferences", label: "Conferences" },
     { href: "#contact", label: "Contact" }

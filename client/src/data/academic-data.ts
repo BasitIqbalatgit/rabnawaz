@@ -305,5 +305,354 @@ export const academicData = {
       date: "April 1-3, 2011",
       type: "IEEE"
     }
+  ],
+
+  courses: [
+    {
+      id: "programming-fundamentals",
+      title: "Programming Fundamentals",
+      code: "ITCP",
+      description: "A comprehensive course covering the fundamentals of programming using C language. Topics include decision control structures, loops, functions, pointers, arrays, and file handling.",
+      batches: [
+        "Fall 2013 — Electrical and Power Engineering (BS-EPE)",
+        "Spring 2014 — Electronic Engineering (BS-EE)",
+        "Spring 2015 — Electrical and Power Engineering (BS-EPE)",
+        "Fall 2015 — Bachelor of Telecom Networks (BTN)",
+        "Spring 16 — Bachelor of Computer Engineering (BCE 2A)",
+        "Fall 17 — Bachelor of Software Engineering (3 Repeater)",
+        "Spring 18 — Bachelor of Computer Science – 1C",
+        "Fall 19 — Bachelor of Computer Science – 2A",
+        "Spring 20 — Bachelor of Software Engineering – 2B",
+        "Spring 21 — Bachelor of Software Engineering – 2C"
+      ],
+      materials: {
+        handbooks: [
+          { title: "Programming Fundamental Course HandBook", author: "Rab Nawaz Jadoon" },
+          { title: "Course Contents of Programming Fundamental", author: "Rab Nawaz Jadoon" },
+          { title: "Weekly Course-Plan- ITCP / Programming Fundamental", author: "Rab Nawaz Jadoon" }
+        ],
+        lectures: [
+          "Orientation of ICP / Programming Fundamentals",
+          "Introduction to C",
+          "Decision Control Structure",
+          "Case Control Structure",
+          "Loops Control Structure (while loop)—(Part I)",
+          "Loops Control Structure (for loop) — (Part – II)",
+          "Loops Control Structure (do-while loop) — (Part – III)",
+          "Functions in C",
+          "Functions in C (Part II)",
+          "Pointers in C",
+          "Function — (Recursion in C)",
+          "Recursion in C",
+          "Arrays in C",
+          "Arrays in C – (Part II)",
+          "Two Dimensional Arrays in C",
+          "Strings in C",
+          "Structures in C",
+          "Structures in C (Part II)",
+          "File Handling in C",
+          "Storage Classes in C"
+        ],
+        videos: [
+          "Decision Control Structure in C",
+          "Switch Control Structure in C",
+          "Loop Control Structure in C (while loop)",
+          "Loop Control Structure (for loop)",
+          "Loop Control Structure (do-while loop)",
+          "Functions in C (Part I)",
+          "Functions in C (Part II)",
+          "Pointers in C",
+          "Recursion in C",
+          "Arrays in C (Part I)",
+          "Arrays in C (Part II)",
+          "2D Arrays in C",
+          "Strings in C",
+          "Structures in C"
+        ],
+        labs: [
+          "Intro to C Programming and Turbo C Compiler",
+          "Program with Basic Arithmetic Operations",
+          "Exercise Problems and Their Implementation",
+          "Decision Control Structure",
+          "Loop Control Structure (While Loop)",
+          "Loop Control Structure (Exercise Working)",
+          "Working with Nested Loops",
+          "Functions in C",
+          "Pointers in C",
+          "Arrays in C",
+          "Arrays and Pointers in C"
+        ],
+        books: [
+          "File Handling in C — Lab Manual Chapter",
+          "Graphics in C — Lab Manual Chapter"
+        ]
+      }
+    },
+    {
+      id: "object-oriented-programming",
+      title: "Object Oriented Programming",
+      code: "OOP",
+      description: "Comprehensive course on Object-Oriented Programming using Java. Covers OOP concepts, inheritance, polymorphism, abstraction, exception handling, and GUI development.",
+      materials: {
+        handbooks: [
+          { title: "Object Oriented Programming (JAVA) – Course Contents", author: "Rab Nawaz Jadoon" },
+          { title: "OOP (Java) – Lab Manual", author: "Rab Nawaz Jadoon" }
+        ],
+        lectures: [
+          "Course Orientation OOP",
+          "Introduction to OOP",
+          "Introduction to Java Applications",
+          "Introduction to Classes and Objects",
+          "Introduction to Arrays and ArrayLists",
+          "Introduction to Java Methods",
+          "Wrapper Classes in Java",
+          "Math Class in Java",
+          "Introduction to Java Access Modifiers",
+          "Introduction to Java Constructors",
+          "Inheritance in Java (Part I)",
+          "Relationship between Superclasses and Subclasses in Java",
+          "Polymorphism and Abstraction in Java",
+          "Abstraction (Abstract Classes, Interfaces, and Inner Classes) in Java",
+          "Association (Aggregation and Composition) in Java",
+          "Exception Handling in Java",
+          "Date and Time Class in Java",
+          "File Processing in Java",
+          "GUI Components in Java (Part I)",
+          "GUI Components in Java (Part II)",
+          "GUI Components and Event Handling in Java (Part III)"
+        ]
+      }
+    },
+    {
+      id: "telecom-network-design",
+      title: "Telecom Network Design (TND)",
+      code: "TND",
+      description: "Advanced course covering telecommunication network design principles, requirement analysis, logical and physical network design for Bachelor of Telecom Networks program.",
+      program: "Bachelor of Telecom Networks – BTN",
+      materials: {
+        lectures: [
+          "Course Orientation TND",
+          "Computer Networks – A Quick Review",
+          "Analyzing business Goals and Constraints",
+          "Analyzing Technical Goals and Tradeoffs",
+          "Analyzing the Existing Internetwork (Part I)",
+          "Analyzing the Existing Internetwork (Part II)",
+          "Characterizing Network Traffic (Part I)",
+          "Characterizing Network Traffic (Part II)",
+          "Characterizing Network Traffic Behaviour (Part III)",
+          "Characterizing QoS Requirements",
+          "Logical Network Design (Part I)",
+          "Logical Network Design (Part II)",
+          "Logical Network Design (Part III)",
+          "Logical Network Design (Part IV)",
+          "Designing Models for Addressing and Numbering",
+          "IP Addressing and Subnetting",
+          "Routing Protocols",
+          "Developing Network Security Strategies",
+          "Selecting Technologies and Devices for Campus Networks"
+        ],
+        reading: [
+          "A Chapter on Bluetooth",
+          "A Chapter on Bridges",
+          "A Performance Comparison of Recent Network Simulators — Research Article",
+          "Network Simulation Tools Survey1 — Research Article",
+          "Network Simulation Tools Survey2 — Research Article",
+          "CASE STUDY — Analysis and Redesign of Existing Campus Networks"
+        ],
+        advanced: [
+          "Data Link Layer",
+          "Data Link Control",
+          "Network Layer",
+          "MultiCast Routing Protocols"
+        ]
+      }
+    },
+    {
+      id: "telecom-network-management",
+      title: "Telecom Network Management (TNM)",
+      code: "TNM",
+      description: "Course focusing on telecommunications network management principles, SNMP protocols, TMN standards, and network management tools.",
+      program: "BTN",
+      materials: {
+        lectures: [
+          "Course Orientation TNM",
+          "Telecom Network Management Basics",
+          "Functional Areas of network Management",
+          "Network Management Principles",
+          "Understanding SNMP-1",
+          "SNMP-Versions [a deeper look inside]",
+          "SNMP-V3[on the Router]",
+          "TMN Standard",
+          "TMN Logical Model",
+          "SNMP vs TMN",
+          "RMON (Remote Monitoring)",
+          "Network Management Tools"
+        ]
+      }
+    },
+    {
+      id: "mobile-communication",
+      title: "Mobile Communication",
+      code: "MC",
+      description: "Comprehensive course covering wireless and mobile communication systems, from 2G to 5G technologies, cellular networks, and wireless sensor networks.",
+      materials: {
+        handbooks: [
+          { title: "Mobile Communication Course Contents", author: "Rab Nawaz Jadoon" }
+        ],
+        lectures: [
+          "Course Orientation Mobile Communication",
+          "Intro to Wireless and Mobile Communication",
+          "Wireless and Mobile Applications",
+          "Wireless Transmission",
+          "Multiplexing",
+          "Intro to Cellular Networks",
+          "2G Cellular Systems",
+          "Functional Architecture of GSM",
+          "2.5G",
+          "3G – Cellular Systems (UMTS) — I",
+          "3G – Cellular Systems (UMTS) — II",
+          "3G – (UMTS-Architecture) — III",
+          "4G LTE (Long Term Evolution)",
+          "4G LTE (Long Term Evolution) —- 3GPP Release 8 Architecture",
+          "5G",
+          "Mobility Management in Cellular Networks",
+          "Wireless Sensor Networks"
+        ]
+      }
+    },
+    {
+      id: "operating-system-concepts",
+      title: "Operating System Concepts",
+      code: "CSC 322",
+      description: "Fundamental course covering operating system principles, process management, memory management, file systems, and security.",
+      materials: {
+        handbooks: [
+          { title: "Course Contents (OS)", author: "Rab Nawaz Jadoon" },
+          { title: "Weekly Course Plan (OS)", author: "Rab Nawaz Jadoon" }
+        ],
+        lectures: [
+          "Course Orientation OSC",
+          "Introduction to OSC",
+          "OS Components and Functions",
+          "OS Kernel Instruction execution and interrupt processing",
+          "Process Management",
+          "Threads",
+          "Concurrent Processes",
+          "Deadlocks in Operating System",
+          "CPU Scheduling",
+          "Main Memory Organization & Management",
+          "Virtual Memory",
+          "Virtual Memory Management",
+          "Secondary Storage Management",
+          "Operating System Security",
+          "Windows 8 Overview"
+        ],
+        reading: [
+          "Operating System — An easy approach",
+          "Performance Assessment of some CPU Scheduling Algorithms — Research Article"
+        ]
+      }
+    },
+    {
+      id: "digital-logic-design",
+      title: "Digital Logic & Design",
+      code: "DLD",
+      description: "Foundation course covering digital logic principles, Boolean algebra, combinational and sequential logic, and digital system design.",
+      materials: {
+        lectures: [
+          "Course Orientation DLD",
+          "Number system DLD",
+          "Binary Codes",
+          "Complements in DLD",
+          "Logic Gates",
+          "Boolean Algebra (Mathematics of Digital Systems)",
+          "Karnaugh Maps",
+          "Karnaugh Maps simplification",
+          "Combinational Logic",
+          "Combinational Logic with MSI and LSI",
+          "Decoder and Encoder",
+          "Multiplexer & Demultiplexer",
+          "Sequential Logic (Flip Flops)",
+          "Manual for Easy Simulator for DLD"
+        ]
+      }
+    },
+    {
+      id: "management-information-systems",
+      title: "Management Information Systems",
+      code: "MIS",
+      description: "Course covering information systems in business, enterprise applications, IT infrastructure, networks, databases, and decision support systems.",
+      materials: {
+        handbooks: [
+          { title: "Course Contents — MIS", author: "Rab Nawaz Jadoon" }
+        ],
+        lectures: [
+          "Course Orientation MIS",
+          "Introduction to MIS",
+          "Global E-Business and Collaboration",
+          "Enterprise Applications",
+          "Competitive Advantages of Information Systems",
+          "SAP and ERP",
+          "IT InfraStructure (Computer Hardware)",
+          "IT InfraStructure (Computer Software)",
+          "Communication Networks (1)",
+          "Categories of Networks (2)",
+          "Network Topologies (3)",
+          "Internet (4)",
+          "Transmission Media (5)",
+          "Transmission Media — Fiber Optic (6)",
+          "Transmission Modes — (7)",
+          "Business uses Networks — (8)",
+          "Fundamental of Databases — (1)",
+          "DB Basic Concepts — (2)",
+          "DBMS Basic Concepts — (3)",
+          "Relational Model — (4)",
+          "Decision Support System — (1)",
+          "Types of Decision Support System — (2)",
+          "Decision Making Process — (3)",
+          "Quality of Decisions and Decision Making — (4)"
+        ]
+      }
+    },
+    {
+      id: "statistical-analysis",
+      title: "Statistical Analysis — Basic Terminologies",
+      code: "STAT",
+      description: "Foundational course covering basic statistical concepts, data types, correlation analysis, and research methodology.",
+      materials: {
+        topics: [
+          "Correlation Analysis",
+          "Identifying Dependent and Independent Variable",
+          "Parametric vs Non Parametric Data and Tests",
+          "Types of Data — Ordinal, Nominal, Interval",
+          "Types of Questions used in Questionnaire",
+          "What are Independent and Dependent Variables",
+          "Examples of Open and close ended questions",
+          "Advantages and Disadvantages of Social Networking"
+        ]
+      }
+    },
+    {
+      id: "professional-practices-it",
+      title: "Professional Practices In IT (PPIT)",
+      code: "PPIT",
+      description: "Course focusing on ethical practices in IT, professional conduct, cybersecurity, and social responsibilities in information technology.",
+      materials: {
+        handbooks: [
+          { title: "Course Contents of PPIT", author: "Rab Nawaz Jadoon" }
+        ],
+        lectures: [
+          "Course Orientation of PPIT",
+          "Ethics in IT",
+          "Ethics for IT workers and IT user",
+          "IT users",
+          "Computers and Internet Crimes"
+        ],
+        reading: [
+          "Who is a true professional?",
+          "Ethical and social issues in the-information age"
+        ]
+      }
+    }
   ]
 };

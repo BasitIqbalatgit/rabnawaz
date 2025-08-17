@@ -4,6 +4,7 @@ import HeroSection from "@/components/hero-section";
 import AboutSection from "@/components/about-section";
 import ExperienceSection from "@/components/experience-section";
 import PublicationsSection from "@/components/publications-section";
+import { CoursesSection } from "@/components/courses-section";
 import GallerySection from "@/components/gallery-section";
 import ConferencesSection from "@/components/conferences-section";
 import ContactSection from "@/components/contact-section";
@@ -42,6 +43,7 @@ export default function Home() {
       <AboutSection />
       <ExperienceSection />
       <PublicationsSection />
+      <CoursesSection />
       <GallerySection />
       <ConferencesSection />
       <ContactSection />
